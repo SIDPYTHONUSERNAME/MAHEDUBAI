@@ -1,0 +1,74 @@
+{
+  "courses": [
+    {
+      "name": "BBA (Day)",
+      "duration": "3 years",
+      "annual_tuition_fee": "AED 47,775",
+      "credits": "Not specified"
+    },
+    {
+      "name": "BBA (Evening)",
+      "duration": "3 years",
+      "annual_tuition_fee": "AED 41,475",
+      "credits": "Not specified"
+    },
+    {
+      "name": "BCom - Professional",
+      "duration": "3 years",
+      "annual_tuition_fee": "AED 42,000",
+      "credits": "Not specified"
+    },
+    {
+      "name": "BCom - Professional (with ACCA)",
+      "duration": "3 years",
+      "annual_tuition_fee": "AED 42,000 + AED 10,500 (ACCA Fee)",
+      "credits": "Not specified"
+    },
+    {
+      "name": "BArch",
+      "duration": "5 years",
+      "annual_tuition_fee": "AED 50,400",
+      "credits": "Not specified"
+    }
+  ],
+  "extracurriculars": [
+    "Dance Club",
+    "Music Club",
+    "Environment Club",
+    "Google Developers Club",
+    "Photography Club",
+    "Literary Club",
+    "Drama Club",
+    "Sports Club",
+    "Entrepreneurship Club",
+    "Robotics Club",
+    "Debate Club",
+    "Cultural Club",
+    "Coding Club",
+    "Art & Craft Club",
+    "Public Speaking Club"
+  ],
+  "events": [
+    "Carnival",
+    "Confluence",
+    "Utsav",
+    "ARCHITEXTURE 2025",
+    "MAHE Dubai Open House",
+    "WoW Manipal Dubai - Freshmen Orientation Week",
+    "3-Day Acting Masterclass",
+    "Inter-University Competitions",
+    "Workshops & Seminars",
+    "Cultural Festivals"
+  ],
+  "contacts": {
+    "general": {
+      "phone": "+971 4 4290 888",
+      "email": "info@manipaldubai.com"
+    },
+    "admissions": {
+      "phone": "+971 4 4290 777",
+      "email": "admissions@manipaldubai.com"
+    },
+    "whatsapp": "+971 50 1318681"
+  }
+}
